@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alagdzen-prog.github.io/https-alagdzen-prog.github.io-/sitemap.xml
