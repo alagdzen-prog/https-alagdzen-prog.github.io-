@@ -623,3 +623,68 @@ code.copy-value {
   background: rgba(24, 33, 41, 0.7);
 }
 .direct-answer h2 { margin-bottom: 8px; }
+
+.updated-stamp {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.eligibility-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(24, 33, 41, 0.55);
+}
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 18px;
+  font-size: 0.95rem;
+}
+.spec-table th,
+.spec-table td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.spec-table th { background: rgba(24, 33, 41, 0.8); }
+.calc-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 16px 0;
+}
+.calc-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+.calc-form input {
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg-elev);
+  color: var(--text);
+  font: inherit;
+}
+.calc-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+.calc-results div {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+.calc-results strong { display: block; font-size: 1.25rem; margin-top: 4px; }
+.page-index ul { columns: 2; gap: 24px; }
+@media (max-width: 760px) {
+  .page-index ul { columns: 1; }
+  .spec-table { display: block; overflow-x: auto; }
+}
